@@ -1,0 +1,11 @@
+# System files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
